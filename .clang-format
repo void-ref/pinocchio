@@ -1,0 +1,68 @@
+---
+BasedOnStyle: LLVM
+
+ColumnLimit: 100
+TabWidth: 4
+IndentWidth: 4
+UseTab: Never
+---
+Language: Cpp
+Standard: Latest
+
+#
+
+# ANCHOR - Args/Params
+AllowAllParametersOfDeclarationOnNextLine: false
+BinPackArguments: false
+BinPackParameters: false
+AccessModifierOffset: -4
+
+# ExperimentalAutoDetectBinPacking: false
+# PenaltyReturnTypeOnItsOwnLine: 100
+# PenaltyBreakBeforeFirstCallParameter: 100
+AlwaysBreakAfterReturnType: None
+PenaltyReturnTypeOnItsOwnLine: 1000
+
+# ANCHOR - Alignment
+AlignAfterOpenBracket: BlockIndent
+AlignConsecutiveAssignments: Consecutive
+AlignConsecutiveMacros: Consecutive
+AlignEscapedNewlinesLeft: false
+AlignOperands: Align
+AlignTrailingComments:
+  Kind: Always
+AlignConsecutiveDeclarations: Consecutive
+
+# ANCHOR - Short Stuff
+AllowShortBlocksOnASingleLine: Never
+AllowShortCaseLabelsOnASingleLine: true
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+
+# ANCHOR - Line Breaks
+AlwaysBreakBeforeMultilineStrings: false
+AlwaysBreakTemplateDeclarations: Yes
+BreakAfterAttributes: Leave
+BreakBeforeBinaryOperators: NonAssignment
+InsertBraces: true
+ReflowComments: true
+
+# RequiresClausePosition: WithFollowing
+
+# ANCHOR - Indentation
+IndentCaseLabels: true
+IndentRequiresClause: false
+NamespaceIndentation: All
+
+PackConstructorInitializers: Never
+ConstructorInitializerIndentWidth: 4
+
+# ANCHOR - Spacing
+SpaceAfterCStyleCast: false
+SpaceBeforeCpp11BracedList: true
+SpaceInEmptyBlock: true
+SpacesInLineCommentPrefix:
+  Minimum: 1
+  Maximum: 1
+MaxEmptyLinesToKeep: 1

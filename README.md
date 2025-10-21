@@ -1,2 +1,3 @@
 # pinocchio
-Pin utility
+
+GPIO utility for the Arduino framework.
